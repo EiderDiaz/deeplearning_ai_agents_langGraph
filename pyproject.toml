@@ -3,13 +3,20 @@ name = "deeplearning-ai-agents-langgraph"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
+    "aiosqlite>=0.22.1",
+    "beautifulsoup4>=4.15.0",
+    "colorama>=0.4.6",
+    "ddgs>=9.16.0",
     "httpx>=0.28.1",
     "langchain-core>=1.6.7",
     "langchain-openai>=1.6.7",
     "langchain-tavily>=0.2.18",
     "langgraph>=1.2.14",
+    "langgraph-checkpoint-sqlite>=3.1.1",
     "openai>=3.24.0",
     "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "tavily-python>=0.8.5",
 ]
 
 [dependency-groups]
