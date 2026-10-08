@@ -7,6 +7,7 @@ dependencies = [
     "beautifulsoup4>=4.15.0",
     "colorama>=0.4.6",
     "ddgs>=9.16.0",
+    "gradio>=6.29.1",
     "httpx>=0.28.1",
     "langchain-core>=1.6.7",
     "langchain-openai>=1.6.7",
